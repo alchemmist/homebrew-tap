@@ -5,21 +5,21 @@
 class LazyTmuxFzf < Formula
   desc "Fast tmux session manager (fzf picker)"
   homepage "https://github.com/alchemmist/lazy-tmux"
-  version "0.3.9"
+  version "0.3.10"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/alchemmist/lazy-tmux/releases/download/v0.3.9/lazy-tmux_darwin_amd64_fzf.tar.gz"
-      sha256 "0a80836ba3495a0c18f202e635c6542e2f848abd41f1c3e1e8bc77ed85a09a5e"
+      url "https://github.com/alchemmist/lazy-tmux/releases/download/v0.3.10/lazy-tmux_darwin_amd64_fzf.tar.gz"
+      sha256 "cc92338f3a39e61280e872d9a6209b29a2083e3c531fe322c4e17a671012d51a"
 
       define_method(:install) do
         bin.install "lazy-tmux" => "lazy-tmux-fzf"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/alchemmist/lazy-tmux/releases/download/v0.3.9/lazy-tmux_darwin_arm64_fzf.tar.gz"
-      sha256 "0fc95814905e6e21b7a55fc968eaffbf463f687b19d2737cab9e794d599eb1a4"
+      url "https://github.com/alchemmist/lazy-tmux/releases/download/v0.3.10/lazy-tmux_darwin_arm64_fzf.tar.gz"
+      sha256 "badd5712482f6c9b34bb45a80e830fb6511d382abaafd3969807fdb90d674c58"
 
       define_method(:install) do
         bin.install "lazy-tmux" => "lazy-tmux-fzf"
@@ -29,15 +29,15 @@ class LazyTmuxFzf < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alchemmist/lazy-tmux/releases/download/v0.3.9/lazy-tmux_linux_amd64_fzf.tar.gz"
-      sha256 "775159d156194989d7b48ca6ce87738a6e6876670422554c5adc949c5b5414a4"
+      url "https://github.com/alchemmist/lazy-tmux/releases/download/v0.3.10/lazy-tmux_linux_amd64_fzf.tar.gz"
+      sha256 "fed8a9c83373e77f3557c7dc1d4764e773251b74deeadd69a656fc9ca945e27d"
       define_method(:install) do
         bin.install "lazy-tmux" => "lazy-tmux-fzf"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alchemmist/lazy-tmux/releases/download/v0.3.9/lazy-tmux_linux_arm64_fzf.tar.gz"
-      sha256 "b012da15c806ae9363e948023da7bfdd514e0244edba2bfed2cacedd4252694f"
+      url "https://github.com/alchemmist/lazy-tmux/releases/download/v0.3.10/lazy-tmux_linux_arm64_fzf.tar.gz"
+      sha256 "8dee58f94f9c73699da8a2ef7b56bc54e821b21a80897110dfa36c75722ebda7"
       define_method(:install) do
         bin.install "lazy-tmux" => "lazy-tmux-fzf"
       end
