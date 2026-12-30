@@ -5,21 +5,21 @@
 class LazyTmux < Formula
   desc "Fast tmux session manager with TUI picker"
   homepage "https://github.com/alchemmist/lazy-tmux"
-  version "0.3.10"
+  version "0.3.11"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/alchemmist/lazy-tmux/releases/download/v0.3.10/lazy-tmux_darwin_amd64.tar.gz"
-      sha256 "97d5f84ecb136d8e8607fabfc276b35cd9a61826675c0653856fddd5515662f5"
+      url "https://github.com/alchemmist/lazy-tmux/releases/download/v0.3.11/lazy-tmux_darwin_amd64.tar.gz"
+      sha256 "d2ea89853ac0db7ca5c8859c218d0477d13a449c23a4e70b36c14c7d6ae12fc8"
 
       define_method(:install) do
         bin.install "lazy-tmux"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/alchemmist/lazy-tmux/releases/download/v0.3.10/lazy-tmux_darwin_arm64.tar.gz"
-      sha256 "d992bd8047b6789b09acc08ef63ba4d3ffb33de2c816d9e4830bf0778e43231a"
+      url "https://github.com/alchemmist/lazy-tmux/releases/download/v0.3.11/lazy-tmux_darwin_arm64.tar.gz"
+      sha256 "5b13dd09b6965297765b1dff0cae444d69a2e75d382492f7edb1a6db9a94e803"
 
       define_method(:install) do
         bin.install "lazy-tmux"
@@ -29,15 +29,15 @@ class LazyTmux < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alchemmist/lazy-tmux/releases/download/v0.3.10/lazy-tmux_linux_amd64.tar.gz"
-      sha256 "f0764965db1bc9968663d5aa7628b4f32175ced6623aceec76b0d34a44be3322"
+      url "https://github.com/alchemmist/lazy-tmux/releases/download/v0.3.11/lazy-tmux_linux_amd64.tar.gz"
+      sha256 "ed5d7c1cd54b976e8f9edeb2797170052958909deed14e08050393bf855449d2"
       define_method(:install) do
         bin.install "lazy-tmux"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alchemmist/lazy-tmux/releases/download/v0.3.10/lazy-tmux_linux_arm64.tar.gz"
-      sha256 "428677f4b01c5ef8b63a03aa8445ff44ac87619317b1c519d930e998bbb9d3cd"
+      url "https://github.com/alchemmist/lazy-tmux/releases/download/v0.3.11/lazy-tmux_linux_arm64.tar.gz"
+      sha256 "234a07e0cf40384efcb7994274833f85a799409d5180a6bf33da5c25597e7429"
       define_method(:install) do
         bin.install "lazy-tmux"
       end
